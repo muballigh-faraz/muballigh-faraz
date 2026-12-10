@@ -1,0 +1,45 @@
+name: Sync Profile HUD Telemetry
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - profile.config.json
+      - tools/generate_profile.py
+      - .github/workflows/update-profile.yml
+
+permissions:
+  contents: write
+
+jobs:
+  update-hud:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate Obsidian & Ruby HUD SVGs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 tools/generate_profile.py
+
+      - name: Commit updated HUD assets
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/*.svg
+          if git diff --cached --quiet; then
+            echo "No HUD updates detected."
+          else
+            git commit -m "chore(hud): sync contribution circuit telemetry"
+            git push
+          fi
