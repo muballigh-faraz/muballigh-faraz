@@ -32,47 +32,47 @@ text{font-family:ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monosp
 <rect x="52" y="118" width="182" height="92" fill="#00d9ff" fill-opacity=".035" stroke="#00d9ff" stroke-opacity=".35"/>
 <path d="M52 130V118H64" fill="none" stroke="#00d9ff" stroke-width="2"/>
 <text x="68" y="140" letter-spacing="1.5" class="dim" style="font-size:10.5px">TOTAL STARS</text>
-<text x="68" y="168" font-weight="700" fill="#00d9ff" filter="url(#g)" opacity=".55" style="font-size:30px">SYNC</text>
-<text x="68" y="168" font-weight="700" fill="#00d9ff" style="font-size:30px">SYNC</text>
+<text x="68" y="168" font-weight="700" fill="#00d9ff" filter="url(#g)" opacity=".55" style="font-size:30px">1</text>
+<text x="68" y="168" font-weight="700" fill="#00d9ff" style="font-size:30px">1</text>
 <text x="68" y="198" fill="#6e7681" style="font-size:12px">across all repos</text>
 </g><g class="ln" style="animation-delay:0.33s">
 <rect x="250" y="118" width="182" height="92" fill="#00d9ff" fill-opacity=".035" stroke="#00d9ff" stroke-opacity=".35"/>
 <path d="M250 130V118H262" fill="none" stroke="#00d9ff" stroke-width="2"/>
 <text x="266" y="140" letter-spacing="1.5" class="dim" style="font-size:10.5px">CONTRIBUTIONS</text>
-<text x="266" y="168" font-weight="700" fill="#00d9ff" filter="url(#g)" opacity=".55" style="font-size:30px">1,244</text>
-<text x="266" y="168" font-weight="700" fill="#00d9ff" style="font-size:30px">1,244</text>
-<text x="266" y="198" fill="#6e7681" style="font-size:12px">preview signal</text>
+<text x="266" y="168" font-weight="700" fill="#00d9ff" filter="url(#g)" opacity=".55" style="font-size:30px">83</text>
+<text x="266" y="168" font-weight="700" fill="#00d9ff" style="font-size:30px">83</text>
+<text x="266" y="198" fill="#6e7681" style="font-size:12px">last 365 days</text>
 </g><g class="ln" style="animation-delay:0.41s">
 <rect x="448" y="118" width="182" height="92" fill="#00d9ff" fill-opacity=".035" stroke="#00d9ff" stroke-opacity=".35"/>
 <path d="M448 130V118H460" fill="none" stroke="#00d9ff" stroke-width="2"/>
 <text x="464" y="140" letter-spacing="1.5" class="dim" style="font-size:10.5px">PULL REQUESTS</text>
-<text x="464" y="168" font-weight="700" fill="#00d9ff" filter="url(#g)" opacity=".55" style="font-size:30px">SYNC</text>
-<text x="464" y="168" font-weight="700" fill="#00d9ff" style="font-size:30px">SYNC</text>
-<text x="464" y="198" fill="#6e7681" style="font-size:12px">run action</text>
+<text x="464" y="168" font-weight="700" fill="#00d9ff" filter="url(#g)" opacity=".55" style="font-size:30px">17</text>
+<text x="464" y="168" font-weight="700" fill="#00d9ff" style="font-size:30px">17</text>
+<text x="464" y="198" fill="#6e7681" style="font-size:12px">17 merged</text>
 </g><g class="ln" style="animation-delay:0.49s">
 <rect x="646" y="118" width="182" height="92" fill="#00d9ff" fill-opacity=".035" stroke="#00d9ff" stroke-opacity=".35"/>
 <path d="M646 130V118H658" fill="none" stroke="#00d9ff" stroke-width="2"/>
 <text x="662" y="140" letter-spacing="1.5" class="dim" style="font-size:10.5px">CURRENT STREAK</text>
-<text x="662" y="168" font-weight="700" fill="#00d9ff" filter="url(#g)" opacity=".55" style="font-size:30px">1d</text>
-<text x="662" y="168" font-weight="700" fill="#00d9ff" style="font-size:30px">1d</text>
-<text x="662" y="198" fill="#6e7681" style="font-size:12px">longest: 14 days</text>
+<text x="662" y="168" font-weight="700" fill="#00d9ff" filter="url(#g)" opacity=".55" style="font-size:30px">2d</text>
+<text x="662" y="168" font-weight="700" fill="#00d9ff" style="font-size:30px">2d</text>
+<text x="662" y="198" fill="#6e7681" style="font-size:12px">longest: 2 days</text>
 </g>
 <g class="ln" style="animation-delay:.6s">
 <rect x="52" y="226" width="300" height="154" fill="#00d9ff" fill-opacity=".035" stroke="#00d9ff" stroke-opacity=".35"/>
 <path d="M52 238V226H64" fill="none" stroke="#00d9ff" stroke-width="2"/>
-<text x="68" y="264" xml:space="preserve"><tspan class="cy">public repos</tspan><tspan class="dim">....</tspan> <tspan class="fg">SYNC</tspan></text>
-<text x="68" y="292" xml:space="preserve"><tspan class="cy">followers</tspan><tspan class="dim">.......</tspan> <tspan class="fg">SYNC</tspan></text>
-<text x="68" y="320" xml:space="preserve"><tspan class="cy">forks</tspan><tspan class="dim">...........</tspan> <tspan class="fg">SYNC</tspan></text>
-<text x="68" y="348" xml:space="preserve"><tspan class="cy">role</tspan><tspan class="dim">............</tspan> <tspan class="fg">Shadbox · 2025</tspan></text>
+<text x="68" y="264" xml:space="preserve"><tspan class="cy">public repos</tspan><tspan class="dim">....</tspan> <tspan class="fg">4</tspan></text>
+<text x="68" y="292" xml:space="preserve"><tspan class="cy">followers</tspan><tspan class="dim">.......</tspan> <tspan class="fg">0</tspan></text>
+<text x="68" y="320" xml:space="preserve"><tspan class="cy">forks</tspan><tspan class="dim">...........</tspan> <tspan class="fg">0</tspan></text>
+<text x="68" y="348" xml:space="preserve"><tspan class="cy">role</tspan><tspan class="dim">............</tspan> <tspan class="fg">Sep 2025 (1y)</tspan></text>
 </g>
 <g class="ln" style="animation-delay:.7s">
 <rect x="368" y="226" width="460" height="154" fill="#00d9ff" fill-opacity=".035" stroke="#00d9ff" stroke-opacity=".35"/>
 <path d="M368 238V226H380" fill="none" stroke="#00d9ff" stroke-width="2"/>
 <text x="384" y="250" letter-spacing="1.5" class="dim" style="font-size:10.5px">TOP LANGUAGES</text>
 <rect x="384" y="268" width="428" height="8" fill="#11161d"/>
-<rect x="384.0" y="268" width="162.6" height="8" fill="#cc342d"/><rect x="546.6" y="268" width="119.8" height="8" fill="#3178c6"/><rect x="666.5" y="268" width="68.5" height="8" fill="#f1e05a"/><rect x="735.0" y="268" width="42.8" height="8" fill="#336791"/><rect x="777.8" y="268" width="34.2" height="8" fill="#00d9ff"/>
-<circle cx="388" cy="300" r="4" fill="#cc342d"/><text x="398" y="304" class="fg" style="font-size:12px">Ruby</text><text x="574" y="304" text-anchor="end" class="dim" style="font-size:12px">38%</text><circle cx="608" cy="300" r="4" fill="#3178c6"/><text x="618" y="304" class="fg" style="font-size:12px">TypeScript</text><text x="794" y="304" text-anchor="end" class="dim" style="font-size:12px">28%</text><circle cx="388" cy="322" r="4" fill="#f1e05a"/><text x="398" y="326" class="fg" style="font-size:12px">JavaScript</text><text x="574" y="326" text-anchor="end" class="dim" style="font-size:12px">16%</text><circle cx="608" cy="322" r="4" fill="#336791"/><text x="618" y="326" class="fg" style="font-size:12px">SQL / Postgres</text><text x="794" y="326" text-anchor="end" class="dim" style="font-size:12px">10%</text><circle cx="388" cy="344" r="4" fill="#00d9ff"/><text x="398" y="348" class="fg" style="font-size:12px">Docker / YAML</text><text x="574" y="348" text-anchor="end" class="dim" style="font-size:12px">8%</text>
+<rect x="384.0" y="268" width="211.0" height="8" fill="#701516"/><rect x="595.0" y="268" width="141.2" height="8" fill="#e34c26"/><rect x="736.2" y="268" width="42.8" height="8" fill="#3572A5"/><rect x="779.0" y="268" width="27.8" height="8" fill="#663399"/><rect x="806.9" y="268" width="5.1" height="8" fill="#384d54"/>
+<circle cx="388" cy="300" r="4" fill="#701516"/><text x="398" y="304" class="fg" style="font-size:12px">Ruby</text><text x="574" y="304" text-anchor="end" class="dim" style="font-size:12px">49%</text><circle cx="608" cy="300" r="4" fill="#e34c26"/><text x="618" y="304" class="fg" style="font-size:12px">HTML</text><text x="794" y="304" text-anchor="end" class="dim" style="font-size:12px">33%</text><circle cx="388" cy="322" r="4" fill="#3572A5"/><text x="398" y="326" class="fg" style="font-size:12px">Python</text><text x="574" y="326" text-anchor="end" class="dim" style="font-size:12px">10%</text><circle cx="608" cy="322" r="4" fill="#663399"/><text x="618" y="326" class="fg" style="font-size:12px">CSS</text><text x="794" y="326" text-anchor="end" class="dim" style="font-size:12px">6%</text><circle cx="388" cy="344" r="4" fill="#384d54"/><text x="398" y="348" class="fg" style="font-size:12px">Dockerfile</text><text x="574" y="348" text-anchor="end" class="dim" style="font-size:12px">1%</text>
 </g>
-<text x="828" y="410" text-anchor="end" fill="#484f58" style="font-size:11px">// preview · push &amp; run action to sync (2026-12-11)</text>
+<text x="828" y="410" text-anchor="end" fill="#484f58" style="font-size:11px">// last sync 2026-12-11</text>
 <path d="M16 0V436M864 0V436" fill="none" stroke="#00d9ff" stroke-width="1.2"/>
 </svg>
