@@ -1,82 +1,19 @@
-<div align="center">
-  <img src="./assets/header-hud.svg" width="100%" alt="Muballigh Faraz — Obsidian & Ruby Crimson HUD" />
-</div>
-
-<br />
-
-### `01 // SYSTEM SPECS`
-
-<table>
-  <tr>
-    <td width="52%" valign="top">
-      <strong>OPERATOR BRIEF</strong><br /><br />
-      <ul>
-        <li><strong>Role:</strong> Software Developer &amp; Open-Source Contributor</li>
-        <li><strong>Focus:</strong> Thread-safe Ruby gems, payment integrations, &amp; backend architecture</li>
-        <li><strong>Flagship Work:</strong> Author of <a href="https://rubygems.org/gems/cashfree_pg"><code>cashfree_pg</code></a> — unofficial Ruby client for the Cashfree Payment Gateway API</li>
-        <li><strong>Philosophy:</strong> Deterministic systems, exact money math, clean public interfaces</li>
-      </ul>
-    </td>
-    <td width="48%" valign="top">
-      <strong>CORE STACK &amp; TOOLING</strong><br /><br />
-      <p>
-        <img src="https://img.shields.io/badge/Ruby-0b0e14?style=for-the-badge&logo=ruby&logoColor=e11d48" alt="Ruby" />
-        <img src="https://img.shields.io/badge/Ruby_on_Rails-0b0e14?style=for-the-badge&logo=rubyonrails&logoColor=e11d48" alt="Ruby on Rails" />
-        <img src="https://img.shields.io/badge/PostgreSQL-0b0e14?style=for-the-badge&logo=postgresql&logoColor=fb7185" alt="PostgreSQL" />
-        <img src="https://img.shields.io/badge/REST_%26_Webhooks-0b0e14?style=for-the-badge&logo=openapiinitiative&logoColor=f59e0b" alt="REST and Webhooks" />
-        <img src="https://img.shields.io/badge/GitHub_Actions-0b0e14?style=for-the-badge&logo=githubactions&logoColor=e11d48" alt="GitHub Actions" />
-        <img src="https://img.shields.io/badge/Linux-0b0e14?style=for-the-badge&logo=linux&logoColor=f8fafc" alt="Linux" />
-      </p>
-      <sub>Customize badges &amp; bio anytime in <code>README.md</code> and <code>profile.config.json</code>.</sub>
-    </td>
-  </tr>
-</table>
-
-<br />
-
-### `02 // CONTRIBUTION CIRCUIT`
-
-<div align="center">
-  <img src="./assets/contribution-circuit.svg" width="100%" alt="52-Week Contribution Circuit and Signal Waveform" />
-</div>
-
-<br />
-
-### `03 // ACTIVE MISSIONS`
-
-| Mission | Classification | Summary | Links |
-| :--- | :--- | :--- | :--- |
-| **`cashfree_pg`** | `RUBY GEM // PAYMENTS` | Unofficial, thread-safe Ruby client for Cashfree PG API with `BigDecimal` precision, orders, UPI, refunds, payment links, &amp; webhook verification. | [GitHub](https://github.com/Shadbox-Infosystem/cashfree_pg) · [RubyGems](https://rubygems.org/gems/cashfree_pg) |
-| **`More Repositories`** | `OPEN SOURCE // ARCHIVE` | Explore all public builds, experiments, and open-source contributions. | [Browse Repos](https://github.com/muballigh-faraz?tab=repositories) |
-
-<!-- Add more featured missions above following the same table row format -->
-
-<br />
-
-### `04 // COMMS CHANNELS`
-
-<div align="center">
-  <a href="https://github.com/muballigh-faraz">
-    <img src="https://img.shields.io/badge/GITHUB-0b0e14?style=for-the-badge&logo=github&logoColor=e11d48" alt="GitHub" />
-  </a>
-  <a href="https://rubygems.org/gems/cashfree_pg">
-    <img src="https://img.shields.io/badge/RUBYGEMS-0b0e14?style=for-the-badge&logo=rubygems&logoColor=e11d48" alt="RubyGems" />
-  </a>
-  <!-- Uncomment and fill in your personal handles:
-  <a href="https://linkedin.com/in/YOUR_HANDLE">
-    <img src="https://img.shields.io/badge/LINKEDIN-0b0e14?style=for-the-badge&logo=linkedin&logoColor=fb7185" alt="LinkedIn" />
-  </a>
-  <a href="https://x.com/YOUR_HANDLE">
-    <img src="https://img.shields.io/badge/X_%2F_TWITTER-0b0e14?style=for-the-badge&logo=x&logoColor=f8fafc" alt="X" />
-  </a>
-  <a href="mailto:YOUR_EMAIL">
-    <img src="https://img.shields.io/badge/EMAIL-0b0e14?style=for-the-badge&logo=gmail&logoColor=f59e0b" alt="Email" />
-  </a>
-  -->
-</div>
-
-<br />
-
-<div align="center">
-  <img src="./assets/footer-hud.svg" width="100%" alt="End of Transmission — muballigh-faraz" />
-</div>
+<p align="center">
+<img src="./assets/header.svg" width="100%" align="top" alt="Muballigh Faraz — Full-Stack Software Engineer at Shadbox Infosystem. Ruby on Rails, React, TypeScript, AWS, Docker, Kubernetes, and AI/RAG solutions.">
+<img src="./assets/links.svg" width="100%" align="top" alt="Links">
+<a href="https://www.linkedin.com/in/muballigh-faraz/"><img src="./assets/links/linkedin.svg" width="25%" align="top" alt="LinkedIn"></a><a href="https://github.com/muballigh-faraz"><img src="./assets/links/github.svg" width="25%" align="top" alt="GitHub"></a><a href="mailto:muballigh.shahid@gmail.com"><img src="./assets/links/email.svg" width="25%" align="top" alt="Email"></a><a href="https://rubygems.org/gems/cashfree_pg"><img src="./assets/links/rubygems.svg" width="25%" align="top" alt="RubyGems"></a>
+<img src="./assets/stats.svg" width="100%" align="top" alt="GitHub stats and top languages for muballigh-faraz: Ruby, TypeScript, JavaScript, PostgreSQL, Docker/YAML.">
+<img src="./assets/contribution-city.svg" width="100%" align="top" alt="Contribution city: an isometric night skyline with one building per day of the last year.">
+<img src="./assets/projects.svg" width="100%" align="top" alt="Projects">
+<a href="https://github.com/Shadbox-Infosystem/cashfree_pg"><img src="./assets/card-cashfree-pg.svg" width="50%" align="top" alt="cashfree_pg — unofficial, thread-safe Ruby client for Cashfree PG API with BigDecimal precision, orders, UPI, refunds, and webhook verification."></a><a href="https://www.linkedin.com/in/muballigh-faraz/"><img src="./assets/card-shadbox.svg" width="50%" align="top" alt="Shadbox Production — Full-Stack Software Engineer building Rails, React, TypeScript, and PostgreSQL apps deployed on AWS, Docker, and Kubernetes."></a>
+<a href="https://www.linkedin.com/in/muballigh-faraz/"><img src="./assets/card-rag-ai.svg" width="50%" align="top" alt="AI & RAG Systems — Retrieval-Augmented Generation workflows, prompt engineering, and Microsoft Azure AI Essentials certified solutions."></a><a href="https://github.com/muballigh-faraz?tab=repositories"><img src="./assets/card-repos.svg" width="50%" align="top" alt="Open Source Archive — explore all public repositories, Ruby tools, and backend experiments on GitHub."></a>
+<img src="./assets/stack.svg" width="100%" align="top" alt="Tech stack. Languages: Ruby, TypeScript, JavaScript, SQL. Frameworks: Ruby on Rails, React, REST APIs. Databases: PostgreSQL. Cloud: AWS, Docker, Kubernetes, GitHub Actions. AI & Tools: RAG, Azure AI, Git, GitLab, Jira.">
+<img src="./assets/certifications.svg" width="100%" align="top" alt="Certifications: verified credentials from Microsoft and LinkedIn">
+<a href="https://www.linkedin.com/in/muballigh-faraz/"><img src="./assets/certs/cert-1.svg" width="100%" align="top" alt="Microsoft Azure AI Essentials (Microsoft & LinkedIn)"></a>
+<a href="https://www.linkedin.com/in/muballigh-faraz/"><img src="./assets/certs/cert-2.svg" width="100%" align="top" alt="Generative AI: From Prompts to Partnership"></a>
+<a href="https://www.linkedin.com/in/muballigh-faraz/"><img src="./assets/certs/cert-3.svg" width="100%" align="top" alt="The GenAI Prompt Playbook: Ready-Made Prompts"></a>
+<a href="https://www.linkedin.com/in/muballigh-faraz/"><img src="./assets/certs/cert-4.svg" width="100%" align="top" alt="Everyday AI Concepts"></a>
+<a href="https://www.linkedin.com/in/muballigh-faraz/"><img src="./assets/certs/cert-5.svg" width="100%" align="top" alt="Your Top AI Questions Answered: AI Literacy for Everyone"></a>
+<a href="https://www.linkedin.com/in/muballigh-faraz/"><img src="./assets/certs/all-certs.svg" width="100%" align="top" alt="View full experience and certifications on LinkedIn"></a>
+<img src="./assets/footer.svg" width="100%" align="top" alt="Connection closed.">
+</p>

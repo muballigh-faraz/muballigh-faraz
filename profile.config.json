@@ -1,15 +1,42 @@
 {
+  "theme": "cyberpunk",
   "username": "muballigh-faraz",
   "display_name": "MUBALLIGH FARAZ",
-  "role": "SOFTWARE DEVELOPER // RUBY & BACKEND",
-  "tagline": "Building thread-safe gems, resilient APIs, and clean backend systems.",
+  "role": "FULL-STACK SOFTWARE ENGINEER",
+  "tagline": "Ruby on Rails • React • TypeScript • AWS | APIs & AI Solutions",
   "status": "OPEN TO COLLABORATE",
-  "focus": "Ruby • Payments • OSS",
-  "location": "UTC+05:30",
+  "focus": "Rails • React • AWS • RAG",
+  "location": "NAGPUR, IN (UTC+05:30)",
+  "terminal_cmd": "$ boot_hud --user muballigh-faraz --mode fullstack+ai",
   "chips": [
-    "RUBY",
     "RAILS",
-    "APIS",
-    "OPEN SOURCE"
-  ]
+    "REACT",
+    "TYPESCRIPT",
+    "AWS",
+    "DOCKER"
+  ],
+  "capabilities": [
+    { "label": "RAILS / BACKEND", "score": 0.94 },
+    { "label": "REACT / TS", "score": 0.88 },
+    { "label": "API & PAYMENTS", "score": 0.92 },
+    { "label": "AWS / K8S", "score": 0.84 },
+    { "label": "POSTGRESQL", "score": 0.89 },
+    { "label": "AI / RAG", "score": 0.82 }
+  ],
+  "stack_allocation": [
+    { "name": "Ruby / Rails", "pct": 92, "color": "#e11d48" },
+    { "name": "React / TypeScript", "pct": 86, "color": "#fb7185" },
+    { "name": "PostgreSQL / APIs", "pct": 88, "color": "#f59e0b" },
+    { "name": "AWS / Docker / K8s", "pct": 82, "color": "#38bdf8" },
+    { "name": "RAG / GenAI Systems", "pct": 78, "color": "#10b981" }
+  ],
+  "comms": {
+    "linkedin_url": "https://www.linkedin.com/in/muballigh-faraz/",
+    "linkedin_handle": "/in/muballigh-faraz",
+    "github_url": "https://github.com/muballigh-faraz",
+    "github_handle": "@muballigh-faraz",
+    "email": "muballigh.shahid@gmail.com",
+    "rubygems_url": "https://rubygems.org/gems/cashfree_pg",
+    "rubygems_handle": "gem: cashfree_pg"
+  }
 }
