@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="200" viewBox="0 0 440 200" role="img" aria-labelledby="t d">
+<title id="t">Open Source Archive</title>
+<desc id="d">Open Source Archive: Explore all public repositories, Ruby libraries, backend services, and active experiments on GitHub.</desc>
+<style>
+text{font-family:ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace;font-size:15px}
+.dim{fill:#8b949e}.cy{fill:#00d9ff}.fg{fill:#c9d1d9}.gr{fill:#3fb950}.wh{fill:#f0fbff}
+@keyframes fadein{from{opacity:0;transform:translateX(-6px)}to{opacity:1;transform:none}}
+@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+.ln{animation:fadein .35s ease-out both}
+.cursor{animation:blink 1.05s step-end infinite}
+.dot{animation:pulse 2s ease-in-out infinite}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#00d9ff" stroke-opacity=".06"/></pattern>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+<filter id="g" x="-20%" y="-60%" width="140%" height="220%"><feGaussianBlur stdDeviation="4"/></filter>
+
+</defs>
+<path d="M424 -40V240" fill="none" stroke="#00d9ff" stroke-width="3" opacity=".55" filter="url(#glow)"/>
+<rect x="0" y="0" width="424" height="200" fill="#03040a"/>
+<rect x="0" y="0" width="424" height="200" fill="url(#grid)"/>
+<g class="ln" style="animation-delay:0.66s">
+<path d="M10 12H372L388 28V188H26L10 172Z" fill="#00d9ff" fill-opacity=".035"/>
+<path d="M10 12H372L388 28V188H26L10 172Z" fill="none" stroke="#00d9ff" stroke-opacity=".4"/>
+<path d="M372 12L388 28" stroke="#00d9ff" stroke-width="2"/>
+<text x="28" y="46" font-weight="700" fill="#00d9ff" filter="url(#g)" opacity=".6" style="font-size:17px">Open Source Archive</text>
+<text x="28" y="46" font-weight="700" class="cy" style="font-size:17px">Open Source Archive</text>
+<path d="M239.4 43l8-8M241.4 35h6v6" fill="none" stroke="#00d9ff" stroke-width="1.6"/>
+<rect x="28" y="58" width="156.6" height="18" fill="none" stroke="#3fb950" stroke-opacity=".8"/>
+<text x="36" y="71" letter-spacing="1" fill="#3fb950" style="font-size:11px">GITHUB REPOSITORIES</text>
+<text x="28" y="100" class="fg" style="font-size:13px">Explore all public repositories, Ruby</text>
+<text x="28" y="120" class="fg" style="font-size:13px">libraries, backend services, and active</text>
+<text x="28" y="140" class="fg" style="font-size:13px">experiments on GitHub.</text>
+<text x="28" y="170" class="dim" style="font-size:12px">Ruby · TypeScript · DevOps</text>
+<path transform="translate(335.6 158) scale(.55)" d="M10 0l2.9 6.6 7.1.6-5.4 4.7 1.6 7L10 15.2 3.8 18.9l1.6-7L0 7.2l7.1-.6z" fill="#e3b341"/><text x="370" y="170" text-anchor="end" class="dim" style="font-size:12px">OSS</text>
+</g>
+<path d="M424 0V200" fill="none" stroke="#00d9ff" stroke-width="1.2"/>
+</svg>
